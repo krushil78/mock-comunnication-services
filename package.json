@@ -1,0 +1,16 @@
+{
+  "name": "mock-communications-service",
+  "version": "1.0.0",
+  "description": "Async REST + WebSocket calling platform simulator",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "uuid": "^9.0.0",
+    "ws": "^8.16.0"
+  }
+}
